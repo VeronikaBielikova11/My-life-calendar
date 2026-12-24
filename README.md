@@ -19,6 +19,11 @@ You can make text bold, change its color, highlight it, and add emojis.
 
 ### 📸 Add a title, notes, and one photo to each year
 
+### ✅ Set goals for each year
+
+* Click the field next to a year and choose **Add a goal**. Press `Enter` to add the next one.
+* Tick off the goals you achieved. The year shows your progress, for example `✓ 3/5`.
+
 ### 🎯 Plan goals for 5 years
 
 * Start with a vision of who you want to become, then outline the steps for each year.
@@ -27,7 +32,7 @@ You can make text bold, change its color, highlight it, and add emojis.
 
 ### 🔎 Search notes
 
-* Search finds words in weekly notes, year titles, and year notes.
+* Search finds words in weekly notes, year titles, year notes, and yearly goals.
 
 ### ⏳ Remember what happened last year
 
