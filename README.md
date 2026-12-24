@@ -72,7 +72,7 @@ Your data is stored only in your browser. It will be lost if you:
 Warning: importing replaces the current calendar data in your browser. Don't share your ZIP file with anyone, as it contains all your entries.
 
 ## 📥 Download
-* Click the link to download the file: [My Life Calendar](https://github.com/user-attachments/files/33467769/my-life-calendar.html) 🦜
+* Open [my-life-calendar.html](https://github.com/VeronikaBielikova11/My-life-calendar/blob/main/my-life-calendar.html) and click the **Download raw file** button (↓) at the top right of the file 🦜
   
 <img width="1347" height="892" alt="Screenshot 2026-10-15 at 05 34 59" src="https://github.com/user-attachments/assets/9ef5c6c3-f97c-4998-9248-5119090b5469" />
 
